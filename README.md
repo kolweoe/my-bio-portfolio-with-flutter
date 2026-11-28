@@ -23,10 +23,23 @@ I believe that meaningful progress comes from consistency, curiosity, and a will
 
 ## Preview
 
+<details>
+<summary><strong>01 — Home Page & Project Showcase</strong></summary>
+
 | Home Page | Project Showcase |
 |:---:|:---:|
 | ![Home Page](screenshots/home.png) | ![Project Showcase](screenshots/projects.png) |
-| ![Project quotes](screenshots/quotes.png) | ![Project interactive](screenshots/interactive.png) |
+
+</details>
+
+<details>
+<summary><strong>02 — My Quote & Project Interactive</strong></summary>
+
+| My Quote | Project Interactive |
+|:---:|:---:|
+| ![My Quote](screenshots/quotes.png) | ![Project Interactive](screenshots/interactive.png) |
+
+</details>
 
 ## Built With
 
