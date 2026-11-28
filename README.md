@@ -23,7 +23,14 @@ I believe that meaningful progress comes from consistency, curiosity, and a will
 
 ## Preview
 
-<!-- Add your application screenshots to the screenshots/ folder -->
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Project Showcase
+![Project Showcase](screenshots/projects.png)
+
+### Interactive Feature
+![Appreciation Button](screenshots/interactive.png)
 
 | Home Page | Project Showcase |
 |:---:|:---:|
